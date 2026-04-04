@@ -115,12 +115,6 @@ Place in project root:
 
 ---
 
-## 👨‍💻 Author
+## ⭐ Acknowledgement
 
-**Dibyanshu Sah**
-
----
-
-## ⭐ Support
-
-If you find this useful, consider giving it a ⭐ on GitHub.
+If you find this project useful, consider giving it a ⭐ on GitHub.
