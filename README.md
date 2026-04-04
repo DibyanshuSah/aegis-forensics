@@ -5,24 +5,30 @@ It enables quick identification of suspicious indicators across multiple file fo
 
 ---
 
+## 🌐 Live Demo
+
+🔗 https://aegis-forensics-cfu4ugtgfne3bk85ztg7z6.streamlit.app/
+
+---
+
 ## 🚀 Features
 
-- 📄 PDF Analysis (Structure + Metadata + Deep Analysis)
-- 🖼️ Image Forensics (EXIF + Strings)
-- 🧪 Binary / EXE Analysis (Strings + Indicators)
-- 📄 DOCX Analysis (Content Inspection)
-- 📦 ZIP Analysis (Suspicious File Detection)
-- 🧠 Intelligent Risk Classification (Low / Medium / High)
+- 📄 PDF Analysis (Structure + Metadata + Deep Analysis)  
+- 🖼️ Image Forensics (EXIF + Strings)  
+- 🧪 Binary / EXE Analysis (Strings + Indicators)  
+- 📄 DOCX Analysis (Content Inspection)  
+- 📦 ZIP Analysis (Suspicious File Detection)  
+- 🧠 Intelligent Risk Classification (Low / Medium / High)  
 
 ---
 
 ## 📂 Supported File Types
 
-- `.pdf`
-- `.jpg` / `.jpeg` / `.png`
-- `.bin` / `.exe`
-- `.docx`
-- `.zip`
+- `.pdf`  
+- `.jpg` / `.jpeg` / `.png`  
+- `.bin` / `.exe`  
+- `.docx`  
+- `.zip`  
 
 ---
 
@@ -30,18 +36,14 @@ It enables quick identification of suspicious indicators across multiple file fo
 
 ### 1. Clone the Repository
 
-```bash
-git clone https://github.com/DibyanshuSah/aegis-forensics.git
-cd aegis-forensics
-```
+    git clone https://github.com/DibyanshuSah/aegis-forensics.git
+    cd aegis-forensics
 
 ---
 
 ### 2. Install Python Dependencies
 
-```bash
-pip install -r requirements.txt
-```
+    pip install -r requirements.txt
 
 ---
 
@@ -53,20 +55,18 @@ This tool integrates with standard forensic utilities for full functionality.
 
 ### 🔹 ExifTool (Required)
 
-Download: https://exiftool.org/
+Download: https://exiftool.org/  
 
 Verify installation:
 
-```bash
-exiftool -ver
-```
+    exiftool -ver
 
 ---
 
 ### 🔹 Strings (Optional but Recommended)
 
 Download:  
-https://learn.microsoft.com/en-us/sysinternals/downloads/strings
+https://learn.microsoft.com/en-us/sysinternals/downloads/strings  
 
 ---
 
@@ -75,20 +75,18 @@ https://learn.microsoft.com/en-us/sysinternals/downloads/strings
 Download:
 
 - PDFiD → https://blog.didierstevens.com/programs/pdf-tools/  
-- PDF Parser → https://blog.didierstevens.com/programs/pdf-tools/
+- PDF Parser → https://blog.didierstevens.com/programs/pdf-tools/  
 
 Place in project root:
 
-- `pdfid.py`
-- `pdf-parser.py`
+- pdfid.py  
+- pdf-parser.py  
 
 ---
 
 ## ▶️ Run the Application
 
-```bash
-streamlit run app.py
-```
+    streamlit run app.py
 
 ---
 
@@ -97,7 +95,7 @@ streamlit run app.py
 - External tools are required for full functionality  
 - Without them → tool runs in **limited mode**  
 - Cloud deployments may not support external binaries  
-- Recommended usage: **Local DFIR environment**
+- Recommended usage: **Local DFIR environment**  
 
 ---
 
