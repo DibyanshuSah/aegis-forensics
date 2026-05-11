@@ -13,12 +13,12 @@ It enables quick identification of suspicious indicators across multiple file fo
 
 ## 🚀 Features
 
-- 📄 PDF Analysis (Structure + Metadata + Deep Analysis)  
-- 🖼️ Image Forensics (EXIF + Strings)  
-- 🧪 Binary / EXE Analysis (Strings + Indicators)  
-- 📄 DOCX Analysis (Content Inspection)  
-- 📦 ZIP Analysis (Suspicious File Detection)  
-- 🧠 Intelligent Risk Classification (Low / Medium / High)  
+- PDF Analysis (Structure + Metadata + Deep Analysis)  
+- Image Forensics (EXIF + Strings)  
+- Binary / EXE Analysis (Strings + Indicators)  
+- DOCX Analysis (Content Inspection)  
+- ZIP Analysis (Suspicious File Detection)  
+- Intelligent Risk Classification (Low / Medium / High)  
 
 ---
 
