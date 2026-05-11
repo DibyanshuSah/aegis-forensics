@@ -373,7 +373,7 @@ class cCVE_2009_3459:
         self.count = 0
 
     def Check(self, lastName, word):
-        if (lastName == '/Colors' and word.isdigit() and int(word) > 2**24): # decided to alert when the number of colors is expressed with more than 3 bytes
+        if (lastName == '/Colors' and word.isdigit() and int(word) > 2**24): 
             self.count += 1
 
 def XMLAddAttribute(xmlDoc, name, value=None):
@@ -555,8 +555,7 @@ def PDFiD(file, allNames=False, extraData=False, disarm=False, force=False, data
             byte = oBinaryFile.byte()
         (word, wordExact, hexcode, lastName, insideStream) = UpdateWords(word, wordExact, slash, words, hexcode, allNames, lastName, insideStream, oEntropy, fOut)
 
-        # check to see if file ended with %%EOF.  If so, we can reset charsAfterLastEOF and add one to EOF count.  This is never performed in
-        # the parse function because it never gets called due to hitting the end of file.
+      
         if byte == None and oPDFEOF != None:
             if oPDFEOF.token == '%%EOF':
                 oPDFEOF.cntEOFs += 1
