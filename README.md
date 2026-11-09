@@ -111,7 +111,7 @@ Place in project root:
 ## 💡 Positioning
 
 > Aegis Forensics is a **lightweight DFIR triage system**, not a full forensic suite.  
-> It is optimized for rapid analysis and early-stage investigation.
+> It is optimized for rapid analysis and early stage investigation.
 
 ---
 
